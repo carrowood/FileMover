@@ -1,0 +1,4 @@
+This is just a simple program that moves all of the files in the current 
+directory into a newly created directory that has a name representing 
+the "create date" file atribute of the file.  I use it to sort photos 
+that I have downloaded from my digital camera.

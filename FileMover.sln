@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 8.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FileMover", "FileMover.csproj", "{70FBD82F-D889-4A81-97AF-0F05D7804FE7}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfiguration) = preSolution
+		Debug = Debug
+		Release = Release
+	EndGlobalSection
+	GlobalSection(ProjectConfiguration) = postSolution
+		{70FBD82F-D889-4A81-97AF-0F05D7804FE7}.Debug.ActiveCfg = Debug|.NET
+		{70FBD82F-D889-4A81-97AF-0F05D7804FE7}.Debug.Build.0 = Debug|.NET
+		{70FBD82F-D889-4A81-97AF-0F05D7804FE7}.Release.ActiveCfg = Release|.NET
+		{70FBD82F-D889-4A81-97AF-0F05D7804FE7}.Release.Build.0 = Release|.NET
+	EndGlobalSection
+	GlobalSection(SolutionItems) = postSolution
+		about.txt = about.txt
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+	EndGlobalSection
+	GlobalSection(ExtensibilityAddIns) = postSolution
+	EndGlobalSection
+EndGlobal
