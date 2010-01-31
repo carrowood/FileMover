@@ -27,7 +27,7 @@ namespace FileMover
 //					f.Attributes.ToString());
 
 				if(f.Name.ToLower() != currentExecutingAssemblyName.ToLower() ){
-					DateTime time = f.CreationTime;
+					DateTime time = f.LastWriteTime;
 					string newDirName = time.ToString("yyyyMMdd");
 					//				Console.WriteLine("newDirName:" + newDirName);
 
