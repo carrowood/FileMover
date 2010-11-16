@@ -5,7 +5,7 @@ using System.Reflection;
 namespace FileMover
 {
 	/// <summary>
-	/// Summary description for Class1.
+	/// Summary description for Class1. 
 	/// </summary>
 	class Class1
 	{
